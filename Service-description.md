@@ -1,6 +1,6 @@
 BepInEx NuGetUpload service allows modding communities to upload and maintain publicised and stripped game assemblies on [BepInEx NuGet feed](https://nuget.bepinex.dev/).
 
-The service is intended for Unity game modding communities to easily generate and distribute game-specific assemblies.  
+The service is intended for Unity game modding communities to generate and distribute game-specific assemblies easily.  
 Basic information:
 
 * Service URL: <https://nuget-upload.bepinex.dev/>
@@ -12,5 +12,41 @@ Basic information:
 
 > This guide is intended for modders who want to upload game-specific assemblies to [BepInEx NuGet feed](https://nuget.bepinex.dev/).  
 > If you are an end-user who wants to consume packages, refer to [how to include packages into your project](#how-to-download-game-assembly-packages).
+
+Do the following:
+
+1. Obtain the upload key.
+
+    To upload game assemblies, you'll first need an upload key. To obtain one, [fill out and send a key request form](https://github.com/BepInEx/BepInEx.NuGetUpload.Service/issues/new?template=key_request.yaml).
+
+2. Go to <https://nuget-upload.bepinex.dev/>
+
+   Once the page is loaded, you should see the following form:
+
+    ![](https://i.imgur.com/vfP6SQI.png)
+
+3. Enter your upload key.
+
+    If entered correctly, you will not see any errors:
+
+    ![](https://i.imgur.com/O29vUV3.png)
+
+4. Select assemblies to upload.
+
+    Click `Choose files` and select all assemblies that you will want to include in the package.
+
+    **NOTE:** Make sure the assemblies are original game assemblies that are **not** publicised and **not** stripped. The assemblies will be automatically stripped and publicised before they are pushed to NuGet.
+
+    ![](https://i.imgur.com/I66GCsU.png)
+
+5. Click `Upload`.
+
+    If everything is correct, the `Upload` button will become clickable. Clicking on will begin the upload process. If any errors occur, you will be notified of them.
+
+6. View the resulting package.
+
+    If upload was successful, you will be prompted to view the uploaded package:
+
+    ![](https://i.imgur.com/BlWgck4.png)
 
 ## How to download game assembly packages
