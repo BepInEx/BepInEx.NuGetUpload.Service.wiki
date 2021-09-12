@@ -50,3 +50,24 @@ Do the following:
     ![](https://i.imgur.com/BlWgck4.png)
 
 ## How to download game assembly packages
+
+In order to use the package from <https://nuget.bepinex.dev/>, you will need to configure NuGet to add it as an additional source.
+
+For C# projects, do the following:
+
+1. Create `NuGet.Config` in your solution folder.
+
+    Add the following contents (or edit your existing file to include the new source):
+
+    ```xml
+    <?xml version="1.0" encoding="utf-8"?>
+    <configuration>
+      <packageSources>
+        <add key="BepInEx" value="https://nuget.bepinex.dev/v3/index.json" />
+      </packageSources>
+    </configuration>
+    ``` 
+
+2. Add package references normally.
+
+    Use your IDE to add the packages normally. You should be able to search for all packages available on [BepInEx NuGet feed](https://nuget.bepinex.dev/)
