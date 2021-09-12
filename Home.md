@@ -19,6 +19,10 @@ Do the following:
 
     To upload game assemblies, you'll first need an upload key. To obtain one, [fill out and send a key request form](https://github.com/BepInEx/BepInEx.NuGetUpload.Service/issues/new?template=key_request.yaml).
 
+    **NOTE:** The upload key is multi-use and is valid for as long as you actively maintain the package. Keep the key secured, but feel free to share it with other modding community members who are willing to help with maintaining the package.
+
+    If the key is lost or compromised, feel free to resubmit the form with a request to reset the key.
+
 2. Go to <https://nuget-upload.bepinex.dev/>
 
    Once the page is loaded, you should see the following form:
