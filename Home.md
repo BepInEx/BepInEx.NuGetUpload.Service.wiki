@@ -27,13 +27,19 @@ Do the following:
 
    Once the page is loaded, you should see the following form:
 
-    ![](https://i.imgur.com/vfP6SQI.png)
+    ![](https://i.imgur.com/hUazTNF.png)
 
 3. Enter your upload key.
 
     If entered correctly, you will not see any errors:
 
-    ![](https://i.imgur.com/O29vUV3.png)
+    ![](https://i.imgur.com/OEtQgKq.png)
+
+4. Enter the game version for which you'll upload the assembly.
+
+    Allowed format is `X.Y.Z.W` where `W` is optional. 
+
+    ![](https://i.imgur.com/XSBbxZ0.png)
 
 4. Select assemblies to upload.
 
