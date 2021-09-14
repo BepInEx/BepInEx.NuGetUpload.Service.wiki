@@ -84,3 +84,9 @@ For C# projects, do the following:
 
     **NOTE**: NuGet package versions will be of format `X.Y.Z.W-r.N` where `N` is automatically incremented by the uploader service.  
     If you need to target the latest available game libraries, use wildcard `*-*` instead of `*`.
+
+3. Enable `Allow unsafe code` in your project
+
+    This is needed so that your code can access private members at runtime.
+
+    If you use new `csproj` format, you can simply add `<AllowUnsafeBlocks>true</AllowUnsafeBlocks>` to `PropertyGroup` element.
