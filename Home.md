@@ -83,4 +83,4 @@ For C# projects, do the following:
     Use your IDE to add the packages normally. You should be able to search for all packages available on [BepInEx NuGet feed](https://nuget.bepinex.dev/)
 
     **NOTE**: NuGet package versions will be of format `X.Y.Z.W-r.N` where `N` is automatically incremented by the uploader service.  
-    If you need to target the latest available game libraries, you use wildcard `*-r.*` instead of `*`.
+    If you need to target the latest available game libraries, you use wildcard `*-*` instead of `*`.
