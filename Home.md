@@ -63,6 +63,8 @@ Do the following:
 
 In order to use the package from <https://nuget.bepinex.dev/>, you will need to configure NuGet to add it as an additional source.
 
+> Note: Alternatively, use [BepInEx.Templates](https://docs.bepinex.dev/articles/dev_guide/plugin_tutorial/1_setup.html#installing-bepinex-plugin-templates) template pack which includes BepInEx plugin templates with preconfigured NuGet settings.
+
 For C# projects, do the following:
 
 1. Create `NuGet.Config` in your solution folder.
